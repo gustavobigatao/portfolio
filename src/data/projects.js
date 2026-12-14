@@ -51,6 +51,21 @@ export const projects = [
     demo: "",
   },
   {
+    id: "fuzue",
+    name: "Fuzuê",
+    featured: false,
+    accent: "#ff4d1c",
+    description:
+      "Fuzuê é um jogo de mímica para jogar com amigos e família em festas, só precisa de um celular passando de mão em mão. As equipes se revezam mimicando palavras enquanto o time tenta adivinhar antes do tempo acabar, com categorias, dificuldade automática e placar final. Tem um Modo Maluco, rodada curta e caótica onde o mímico pode trocar no meio da jogada. Funciona offline como PWA e também tem build para Android.",
+    technologies: ["React", "TypeScript", "Vite", "Tailwind", "Zustand", "Capacitor", "PWA"],
+    image: "/projects/fuzue-logo.svg",
+    // TODO: inserir vídeo de demonstração do Fuzuê aqui
+    video: "",
+    github: "",
+    githubPrivate: true, // repositório privado, ainda em desenvolvimento
+    demo: "https://fuzue-sandy.vercel.app",
+  },
+  {
     id: "apinasa",
     name: "ApiNasa",
     featured: false,

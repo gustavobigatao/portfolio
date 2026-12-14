@@ -51,8 +51,9 @@
     transform: translateX(0);
   }
   to {
-    /* a lista se repete 4x, então -25% volta exatamente ao início sem "pulo" */
-    transform: translateX(-25%);
+    /* -100% dividido pelo número de cópias calculado em runtime = a largura
+       exata de um conjunto de ícones, então o loop fecha sem "pulo" */
+    transform: translateX(calc(-100% / var(--tech-copies, 2)));
   }
 }
 
