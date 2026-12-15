@@ -63,7 +63,7 @@ export const projects = [
     video: "",
     github: "",
     githubPrivate: true, // repositório privado, ainda em desenvolvimento
-    demo: "https://fuzue-sandy.vercel.app",
+    demo: "https://fuzuebr.vercel.app",
   },
   {
     id: "apinasa",
