@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400">
+  <defs>
+    <symbol id="seal" viewBox="0 0 200 200">
+      <path
+        d="M 186.0 100.0 Q 191.6 116.1 180.8 129.4 Q 180.5 146.5 165.9 155.3 Q 159.8 171.2 143.0 174.5 Q 131.8 187.4 114.9 184.7 Q 100.0 193.0 85.1 184.7 Q 68.2 187.4 57.0 174.5 Q 40.2 171.2 34.1 155.3 Q 19.5 146.5 19.2 129.4 Q 8.4 116.1 14.0 100.0 Q 8.4 83.9 19.2 70.6 Q 19.5 53.5 34.1 44.7 Q 40.2 28.8 57.0 25.5 Q 68.2 12.6 85.1 15.3 Q 100.0 7.0 114.9 15.3 Q 131.8 12.6 143.0 25.5 Q 159.8 28.8 165.9 44.7 Q 180.5 53.5 180.8 70.6 Q 191.6 83.9 186.0 100.0 Z"
+        fill="#b23a2e"
+      />
+      <text
+        x="100"
+        y="121"
+        text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-weight="900"
+        font-size="68"
+        letter-spacing="-2"
+        fill="#e7ddc3"
+      >FB</text>
+    </symbol>
+  </defs>
+
+  <rect width="640" height="400" fill="#e7ddc3" />
+
+  <use href="#seal" x="64" y="100" width="200" height="200" />
+
+  <text x="290" y="215" font-family="Arial, sans-serif" font-size="68" font-weight="900" fill="#2a1f1a" letter-spacing="-2">Fuzuê</text>
+  <text x="290" y="255" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#b23a2e" letter-spacing="-1">Business</text>
+  <text x="292" y="286" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2.5" fill="#2a1f1a" opacity="0.55">CORPORATE CHARADES</text>
+</svg>

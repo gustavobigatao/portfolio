@@ -66,6 +66,20 @@ export const projects = [
     demo: "https://fuzuebr.vercel.app",
   },
   {
+    id: "fuzue-business",
+    name: "Fuzuê Business",
+    featured: false,
+    accent: "#b23a2e",
+    description:
+      "Spin-off do Fuzuê voltado ao público corporativo, com conteúdo e interface em inglês para mercado internacional. Mantém a mesma base técnica do jogo original, mas com cartas e categorias adaptadas ao ambiente de trabalho (jargão, cargos, filmes e séries de negócios) e os mesmos três modos de jogo. Publicado como PWA, com build para Android.",
+    technologies: ["React", "TypeScript", "Vite", "Tailwind", "Zustand", "Capacitor", "PWA"],
+    image: "/projects/fuzue-business-logo.svg",
+    video: "",
+    github: "",
+    githubPrivate: true, // repositório privado
+    demo: "https://fuzue-business.vercel.app",
+  },
+  {
     id: "apinasa",
     name: "ApiNasa",
     featured: false,
