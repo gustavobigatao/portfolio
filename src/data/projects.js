@@ -9,7 +9,7 @@ export const projects = [
     featured: true,
     accent: "#b3211c",
     description:
-      "BGT Fit é um app de treino para Personal Trainers e seus alunos, em Flutter com Supabase no backend. O personal monta os treinos, mantém uma biblioteca de exercícios (padrão e personalizados) e acompanha as avaliações físicas dos alunos. O aluno executa o treino, registra séries e cargas, e acompanha evolução, XP e conquistas. A assinatura PRO, via Mercado Pago, libera um boneco 3D interativo de anatomia muscular e um ranking de constância entre os alunos.",
+      "Aplicativo de treino para personal trainers e seus alunos, desenvolvido em Flutter com Supabase no backend. O personal monta treinos, mantém uma biblioteca de exercícios padrão e personalizados, e acompanha as avaliações físicas de cada aluno. O aluno executa o treino, registra séries e cargas, e acompanha evolução, XP e conquistas. A assinatura PRO, integrada ao Mercado Pago, libera um boneco 3D interativo de anatomia muscular e um ranking de constância entre os alunos.",
     technologies: ["Flutter", "Dart", "Supabase", "PostgreSQL", "3D", "Mercado Pago", "Git"],
     image: "/projects/bgt-fit-logo.png",
     // TODO: trocar pelo vídeo de demonstração quando quiser voltar a mostrá-lo (ex: "/projects/bgt-fit-demo.mp4")
@@ -24,7 +24,7 @@ export const projects = [
     featured: false,
     accent: "#775a19",
     description:
-      "Capillaris é um sistema de gestão para clínicas de tratamento capilar, com apps separados para profissionais (Flutter) e para pacientes e administração (portal em React), além de uma API em FastAPI multi-tenant com controle de permissões por papel. Fiz com um colega: cuidamos de prontuário, agenda, tratamentos, fotos e faturamento, com conformidade LGPD (consentimento, exportação e anonimização de dados). O site institucional tem uma experiência 3D controlada por scroll, feita do zero com three.js.",
+      "Sistema de gestão para clínicas de tratamento capilar, com aplicativos separados para profissionais (Flutter) e para pacientes e administração (portal em React), além de uma API em FastAPI multi-tenant com controle de permissões por papel. Desenvolvido em dupla, cobrindo prontuário, agenda, tratamentos, fotos e faturamento, com conformidade à LGPD (consentimento, exportação e anonimização de dados). O site institucional tem uma experiência 3D controlada por scroll, construída do zero com three.js.",
     collaborative: true,
     technologies: ["FastAPI", "Flutter", "React", "PostgreSQL", "Three.js", "JWT", "Git"],
     image: "/projects/capillaris-logo.svg",
@@ -40,7 +40,7 @@ export const projects = [
     featured: false,
     accent: "#6ba384",
     description:
-      "O Aureon é um app educacional para preparação de vestibular, com uma trilha gamificada por matéria: um mapa de fases com questões de múltipla escolha e de preencher lacuna, XP e moedas. Foi desenvolvido em equipe, junto com a Unicive e a UEM, multi-tenant para atender as duas instituições. Entrei principalmente na parte de Flutter: construí a feature de preencher lacuna e depois trabalhei nos testes automatizados end-to-end.",
+      "Aplicativo educacional para preparação de vestibular, com trilha gamificada por matéria: um mapa de fases com questões de múltipla escolha e de preenchimento de lacunas, XP e moedas. Desenvolvido em equipe, em parceria com a Unicive e a UEM, com arquitetura multi-tenant para atender as duas instituições. Atuei principalmente na parte de Flutter, implementando a funcionalidade de preenchimento de lacunas e os testes automatizados end-to-end.",
     collaborative: true,
     technologies: ["Flutter", "Dart", "Supabase", "Provider", "Git"],
     image: "/projects/aureon-logo.png",
@@ -54,9 +54,9 @@ export const projects = [
     id: "fuzue",
     name: "Fuzuê",
     featured: false,
-    accent: "#ff4d1c",
+    accent: "#cc6a2e",
     description:
-      "Fuzuê é um jogo de mímica para jogar com amigos e família em festas, só precisa de um celular passando de mão em mão. As equipes se revezam mimicando palavras enquanto o time tenta adivinhar antes do tempo acabar, com categorias, dificuldade automática e placar final. Tem um Modo Maluco, rodada curta e caótica onde o mímico pode trocar no meio da jogada. Funciona offline como PWA e também tem build para Android.",
+      "Jogo de mímica para grupos, pensado para festas e encontros com amigos e família, jogado a partir de um único celular passando de mão em mão. As equipes se revezam mimicando palavras enquanto o time tenta adivinhar antes do tempo acabar, com categorias, dificuldade automática e placar final. Inclui o Modo Maluco, uma variação de rodada curta em que o mímico pode ser trocado no meio da jogada. Funciona offline como PWA e também tem build para Android.",
     technologies: ["React", "TypeScript", "Vite", "Tailwind", "Zustand", "Capacitor", "PWA"],
     image: "/projects/fuzue-logo.svg",
     // TODO: inserir vídeo de demonstração do Fuzuê aqui
@@ -71,7 +71,7 @@ export const projects = [
     featured: false,
     accent: "#c9564a",
     description:
-      "Projeto que fiz com um colega pra praticar Python e FastAPI: o NASA Explorer, um painel que integra várias APIs públicas da NASA, como APOD, Asteroids NeoWs, DONKI, EONET, EPIC e Satellite Situation Center, entre outras.",
+      "NASA Explorer, um painel que integra diversas APIs públicas da NASA, como APOD, Asteroids NeoWs, DONKI, EONET, EPIC e Satellite Situation Center, entre outras. Desenvolvido em dupla como projeto de prática em Python e FastAPI.",
     collaborative: true,
     technologies: ["Python", "FastAPI", "REST API"],
     image: "/projects/apinasa-cover.png",
