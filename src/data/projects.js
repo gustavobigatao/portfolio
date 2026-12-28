@@ -71,8 +71,8 @@ export const projects = [
     featured: false,
     accent: "#b23a2e",
     description:
-      "Spin-off do Fuzuê voltado ao público corporativo, com conteúdo e interface em inglês para mercado internacional. Mantém a mesma base técnica do jogo original, mas com cartas e categorias adaptadas ao ambiente de trabalho (jargão, cargos, filmes e séries de negócios) e os mesmos três modos de jogo. Publicado como PWA, com build para Android.",
-    technologies: ["React", "TypeScript", "Vite", "Tailwind", "Zustand", "Capacitor", "PWA"],
+      "Spin-off do Fuzuê voltado ao público corporativo, com conteúdo e interface em inglês para mercado internacional. Mantém a mesma base técnica do jogo original, mas com cartas e categorias adaptadas ao ambiente de trabalho (jargão, cargos, filmes e séries de negócios) e os mesmos três modos de jogo. Disponível como site, sem necessidade de instalação.",
+    technologies: ["React", "TypeScript", "Vite", "Tailwind", "Zustand", "PWA"],
     image: "/projects/fuzue-business-logo.svg",
     video: "",
     github: "",
